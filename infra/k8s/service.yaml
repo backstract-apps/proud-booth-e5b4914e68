@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: proud-booth-e5b4914e68-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: proud-booth-e5b4914e68
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
